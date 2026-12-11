@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kedardev01.github.io/dotnet-portfolio/sitemap.xml

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Kedar Pathare | C# and .NET Developer (ASP.NET Core, SQL Server)</title>
+  <meta name="description" content="Kedar Pathare is a third-year B.Sc. IT student who builds with C#, ASP.NET Core MVC and SQL Server. Explore his projects and get in touch about a .NET internship.">
+  <meta name="author" content="Kedar Ravindra Pathare">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kedardev01.github.io/dotnet-portfolio/">
+
+  <!-- Browser UI colours (updated by main.js when the theme changes) -->
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0b1b" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kedar Pathare">
+  <meta property="og:title" content="Kedar Pathare | C# and .NET Developer">
+  <meta property="og:description" content="Third-year B.Sc. IT student building with C#, ASP.NET Core and SQL Server. Open to a .NET internship.">
+  <meta property="og:url" content="https://kedardev01.github.io/dotnet-portfolio/">
+  <meta property="og:image" content="https://kedardev01.github.io/dotnet-portfolio/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kedar Pathare, C# and .NET developer, beside a terminal window running dotnet run.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Apply the saved (or system) theme before first paint to avoid a flash -->
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kedar Ravindra Pathare",
+    "alternateName": "Kedar Pathare",
+    "jobTitle": "C# and .NET Developer",
+    "description": "Third-year B.Sc. IT student who builds with C#, ASP.NET Core MVC and SQL Server, open to a .NET internship.",
+    "url": "https://kedardev01.github.io/dotnet-portfolio/",
+    "sameAs": [
+      "https://github.com/kedardev01",
+      "https://www.linkedin.com/in/kedar-pathare-b6a260433/"
+    ],
+    "knowsAbout": ["C#", ".NET", "ASP.NET Core MVC", "SQL Server", "HTML", "CSS", "JavaScript"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Icon sprite (referenced with <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></g></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A2.5 2.5 0 0 1 2 12.5v-8A2.5 2.5 0 0 1 4.5 2h8A2.5 2.5 0 0 1 15 4.5V5"/></g></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.5 5 5 10-11"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-command" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="wordmark" href="#top" aria-label="Kedar Pathare, back to top">
+        <svg class="wordmark__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="15" fill="currentColor"/>
+          <path d="m19 22 12 10-12 10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M36 44h12" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <span>Kedar Pathare</span>
+      </a>
+
+      <nav class="nav" id="siteNav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a class="nav__cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="bar__tools">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+          <svg class="icon icon--open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="status"><span class="status__dot" aria-hidden="true"></span>Available for internships</p>
+          <h1 class="hero__title" id="hero-title">Kedar<br>Pathare</h1>
+          <p class="hero__role">C# and .NET developer</p>
+          <p class="hero__summary">
+            I’m a third-year B.Sc. IT student who builds with C#, ASP.NET Core and SQL Server.
+            I’m seeking a .NET internship where I can contribute to real products, work alongside experienced engineers and keep raising the standard of my work.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#projects">View projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero__links" aria-label="Profiles">
+            <li><a href="https://github.com/kedardev01" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.linkedin.com/in/kedar-pathare-b6a260433/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="mailto:kedarpathare01@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
+          </ul>
+        </div>
+
+        <!-- The signature element: a code-editor card showing a simple C# class -->
+        <figure class="editor-wrap">
+          <div class="console console--hero editor" role="group" aria-label="Code editor showing KedarProfile.cs">
+            <div class="console__bar">
+              <span class="editor__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="console__tab"><span class="console__glyph" aria-hidden="true">C#</span><span class="console__name">KedarProfile.cs</span></div>
+            </div>
+            <div class="console__body">
+              <span class="ln" style="--d:300"><span class="k">public</span> <span class="k">class</span> <span class="ty">KedarProfile</span></span>
+              <span class="ln" style="--d:410"><span class="p">{</span></span>
+              <span class="ln in" style="--d:520"><span class="k">public</span> <span class="k">string</span> <span class="pr">Name</span> <span class="p">=&gt;</span> <span class="cont"><span class="s">"Kedar Ravindra Pathare"</span><span class="p">;</span></span></span>
+              <span class="ln in" style="--d:630"></span>
+              <span class="ln in" style="--d:740"><span class="k">public</span> <span class="k">string</span> <span class="pr">Education</span> <span class="p">=&gt;</span> <span class="s">"TYBSc IT"</span><span class="p">;</span></span>
+              <span class="ln in" style="--d:850"></span>
+              <span class="ln in" style="--d:960"><span class="k">public</span> <span class="k">string</span> <span class="pr">Focus</span> <span class="p">=&gt;</span> <span class="cont"><span class="s">"C# and .NET Development"</span><span class="p">;</span></span></span>
+              <span class="ln in" style="--d:1070"></span>
+              <span class="ln in" style="--d:1180"><span class="k">public</span> <span class="k">string</span> <span class="pr">Goal</span> <span class="p">=&gt;</span> <span class="cont"><span class="s">"Learn, Practise and Improve"</span><span class="p">;</span></span></span>
+              <span class="ln" style="--d:1290"><span class="p">}</span></span>
+            </div>
+            <p class="editor__tag reveal-late" style="--d:1540">Building skills, one project at a time.</p>
+            <div class="editor__status reveal-late" style="--d:1740">
+              <span class="editor__status-l"><svg class="icon" aria-hidden="true"><use href="#i-command"/></svg>Always learning</span>
+              <span class="editor__status-r"><span>C#</span><span>.NET</span></span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="band" id="about" aria-labelledby="about-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 class="section-title" id="about-title">About me</h2>
+        </div>
+        <div class="split__body prose">
+          <p class="lead">I build with C# and .NET, and I care about code that is clear, correct and easy to maintain.</p>
+          <p>
+            My work centres on C#, ASP.NET Core MVC and SQL Server, backed by the HTML, CSS and
+            JavaScript that every web application rests on.
+          </p>
+          <p>
+            I’m a third-year B.Sc. Information Technology student, and I build to understand: each project
+            here began as an idea I wanted to master and finished as working code I can explain line by line.
+            I’m now looking for an internship where I can apply that discipline to real products, take on
+            meaningful tasks and contribute to an experienced team.
+          </p>
+
+          <dl class="principles">
+            <div class="principles__row">
+              <dt>Strong foundations</dt>
+              <dd>I get the fundamentals right (types, control flow, methods) before reaching for a framework.</dd>
+            </div>
+            <div class="principles__row">
+              <dt>Build to understand</dt>
+              <dd>Every project is small, finished and explainable, so each concept becomes code I can run, read and defend.</dd>
+            </div>
+            <div class="principles__row">
+              <dt>Open to feedback</dt>
+              <dd>Code review and mentoring are the fastest route to better code, and I act on both.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section class="band band--alt" id="skills" aria-labelledby="skills-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 class="section-title" id="skills-title">Skills</h2>
+          <p class="split__note">The technologies I build with.</p>
+        </div>
+
+        <div class="split__body">
+          <div class="skill-group">
+            <h3 class="skill-group__title">.NET</h3>
+            <ul class="skill-list">
+              <li class="skill">
+                <span class="skill__name">C#</span>
+                <span class="skill__desc">Data types, control flow, methods and console applications, written to be clear and reliable.</span>
+              </li>
+              <li class="skill">
+                <span class="skill__name">ASP.NET Core MVC</span>
+                <span class="skill__desc">Models, views and controllers working together to serve dynamic web pages.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Data</h3>
+            <ul class="skill-list">
+              <li class="skill">
+                <span class="skill__name">SQL Server</span>
+                <span class="skill__desc">Tables, relationships and queries that keep application data organised.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Web</h3>
+            <ul class="skill-list">
+              <li class="skill">
+                <span class="skill__name">HTML</span>
+                <span class="skill__desc">Semantic, well-structured pages with clear headings, links and forms.</span>
+              </li>
+              <li class="skill">
+                <span class="skill__name">CSS</span>
+                <span class="skill__desc">Responsive layouts with deliberate typography, colour and spacing.</span>
+              </li>
+              <li class="skill">
+                <span class="skill__name">JavaScript</span>
+                <span class="skill__desc">Functions, DOM selection and interactions that make pages respond.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="band" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="projects-title">Projects</h2>
+          <p class="section-head__intro">
+            Four C# console programs, each built around one clear idea.
+            Every program runs in the terminal and validates its input, so a wrong entry never crashes it.
+          </p>
+        </div>
+
+        <!--
+          To add a project: copy one <article class="project">…</article> block below.
+          To link its source code, add this line after the paragraph:
+          <p class="project__link"><a href="https://github.com/kedardev01/REPO-NAME" target="_blank" rel="noopener noreferrer">View source on GitHub<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        -->
+        <div class="projects">
+
+          <article class="project">
+            <figure class="console">
+              <div class="console__bar">
+                <div class="console__tab"><span class="console__glyph" aria-hidden="true">&gt;_</span>MiniAtm</div>
+              </div>
+              <div class="console__body">
+                <span class="ln"><span class="t-prompt">PS&gt;</span> <span class="t-cmd">dotnet run</span></span>
+                <span class="ln">Enter 4-digit PIN: <span class="t-in">1111</span></span>
+                <span class="ln"><span class="t-warn">Incorrect PIN. Attempts left: 2</span></span>
+                <span class="ln">Enter 4-digit PIN: <span class="t-in">1234</span></span>
+                <span class="ln"></span>
+                <span class="ln">1. Check balance</span>
+                <span class="ln">2. Deposit</span>
+                <span class="ln">3. Withdraw</span>
+                <span class="ln">4. Exit</span>
+                <span class="ln">Choose an option: <span class="t-in">3</span></span>
+                <span class="ln">Amount to withdraw: <span class="t-in">9000</span></span>
+                <span class="ln"><span class="t-warn">Insufficient balance. You have ₹5,000.00.</span></span>
+              </div>
+              <figcaption class="console__foot">Sample output</figcaption>
+            </figure>
+            <h3 class="project__title">Mini ATM</h3>
+            <p class="project__text">A PIN-protected banking menu with balance, deposit and withdrawal. Every amount is validated, so a bad entry or an overdraft is refused with a clear message.</p>
+            <p class="project__meta"><span>Concepts:</span> loops, switch, decimal, input validation</p>
+          </article>
+
+          <article class="project">
+            <figure class="console">
+              <div class="console__bar">
+                <div class="console__tab"><span class="console__glyph" aria-hidden="true">&gt;_</span>ShoppingBill</div>
+              </div>
+              <div class="console__body">
+                <span class="ln"><span class="t-prompt">PS&gt;</span> <span class="t-cmd">dotnet run</span></span>
+                <span class="ln">Enter item prices. Type 0 to finish.</span>
+                <span class="ln">Item 1 price: ₹<span class="t-in">450</span></span>
+                <span class="ln">Item 2 price: ₹<span class="t-in">1250.50</span></span>
+                <span class="ln">Item 3 price: ₹<span class="t-in">799.50</span></span>
+                <span class="ln">Item 4 price: ₹<span class="t-in">0</span></span>
+                <span class="ln"></span>
+                <span class="ln">----------- BILL -----------</span>
+                <span class="ln">Items      : 3</span>
+                <span class="ln">Subtotal   : ₹  2,500.00</span>
+                <span class="ln">Discount   : ₹    125.00 (5%)</span>
+                <span class="ln">Total      : <span class="t-ok">₹  2,375.00</span></span>
+              </div>
+              <figcaption class="console__foot">Sample output</figcaption>
+            </figure>
+            <h3 class="project__title">Shopping Bill</h3>
+            <p class="project__text">Reads item prices until you enter 0, then prints a bill with the subtotal, an automatic discount and the final total.</p>
+            <p class="project__meta"><span>Concepts:</span> sentinel loop, if / else if, formatted output</p>
+          </article>
+
+          <article class="project">
+            <figure class="console">
+              <div class="console__bar">
+                <div class="console__tab"><span class="console__glyph" aria-hidden="true">&gt;_</span>TodoList</div>
+              </div>
+              <div class="console__body">
+                <span class="ln"><span class="t-prompt">PS&gt;</span> <span class="t-cmd">dotnet run</span></span>
+                <span class="ln"></span>
+                <span class="ln">1) Add  2) View  3) Remove  4) Exit</span>
+                <span class="ln">Choose: <span class="t-in">1</span></span>
+                <span class="ln">Task: <span class="t-in">Finish ATM project</span></span>
+                <span class="ln"><span class="t-ok">Added. Tasks in your list: 1</span></span>
+                <span class="ln"></span>
+                <span class="ln">1) Add  2) View  3) Remove  4) Exit</span>
+                <span class="ln">Choose: <span class="t-in">2</span></span>
+                <span class="ln">Your tasks (1):</span>
+                <span class="ln">1. Finish ATM project</span>
+                <span class="ln"></span>
+              </div>
+              <figcaption class="console__foot">Sample output</figcaption>
+            </figure>
+            <h3 class="project__title">To-Do List</h3>
+            <p class="project__text">Add, view and remove tasks from a numbered list. A wrong task number is rejected, so the program never crashes.</p>
+            <p class="project__meta"><span>Concepts:</span> List, for loop, index validation</p>
+          </article>
+
+          <article class="project">
+            <figure class="console">
+              <div class="console__bar">
+                <div class="console__tab"><span class="console__glyph" aria-hidden="true">&gt;_</span>PasswordChecker</div>
+              </div>
+              <div class="console__body">
+                <span class="ln"><span class="t-prompt">PS&gt;</span> <span class="t-cmd">dotnet run</span></span>
+                <span class="ln"></span>
+                <span class="ln">Password (press Enter to quit): <span class="t-in">hello</span></span>
+                <span class="ln">Strength: <span class="t-warn">Weak (1/5)</span></span>
+                <span class="ln">- Use at least 8 characters.</span>
+                <span class="ln">- Add an uppercase letter.</span>
+                <span class="ln">- Add a number.</span>
+                <span class="ln">- Add a symbol such as ! or @.</span>
+                <span class="ln"></span>
+                <span class="ln">Password (press Enter to quit): <span class="t-in">Hello@2026</span></span>
+                <span class="ln">Strength: <span class="t-ok">Strong (5/5)</span></span>
+                <span class="ln">Nothing to improve.</span>
+              </div>
+              <figcaption class="console__foot">Sample output</figcaption>
+            </figure>
+            <h3 class="project__title">Password Strength Checker</h3>
+            <p class="project__text">Scores a password out of five on length, case, digits and symbols, then lists exactly what to improve. Nothing is stored or sent anywhere.</p>
+            <p class="project__meta"><span>Concepts:</span> foreach over characters, char methods, bool flags</p>
+          </article>
+
+        </div>
+
+        <p class="projects__note">
+          The console output above shows how each program behaves. These and one more, a student result sheet, are in my
+          <a href="https://github.com/kedardev01/csharp-projects" target="_blank" rel="noopener noreferrer">csharp-projects repository<svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+          on GitHub.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== EDUCATION ============================== -->
+    <section class="band band--alt" id="education" aria-labelledby="education-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 class="section-title" id="education-title">Education</h2>
+        </div>
+        <div class="split__body">
+          <article class="degree">
+            <h3 class="degree__title">Bachelor of Science in Information Technology</h3>
+            <p class="degree__meta">Third year (TYBSc IT), currently enrolled</p>
+            <p>A degree programme focused on programming, software development and the core principles of information technology.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <div class="contact__main">
+          <h2 class="contact__title" id="contact-title">Let’s talk about an internship</h2>
+          <p class="contact__intro">
+            I’m looking for a .NET or C# internship where I can contribute to real work.
+            If you’re hiring, mentoring, or know of an opening, I’d love to hear from you.
+          </p>
+
+          <ul class="contact__list">
+            <li class="contact__row">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <div class="contact__value"><span class="contact__label">Email</span><a href="mailto:kedarpathare01@gmail.com">kedarpathare01@gmail.com</a></div>
+              <button class="copy-btn" id="copyEmail" type="button" data-copy="kedarpathare01@gmail.com">
+                <svg class="icon icon--sm icon--copy" aria-hidden="true"><use href="#i-copy"/></svg>
+                <svg class="icon icon--sm icon--done" aria-hidden="true"><use href="#i-check"/></svg>
+                <span class="copy-btn__text">Copy</span><span class="sr-only"> email address</span>
+              </button>
+            </li>
+            <li class="contact__row">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              <div class="contact__value"><span class="contact__label">Phone</span><a href="tel:+919136769462">+91 91367 69462</a></div>
+            </li>
+            <li class="contact__row">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+              <div class="contact__value"><span class="contact__label">LinkedIn</span><a href="https://www.linkedin.com/in/kedar-pathare-b6a260433/" target="_blank" rel="noopener noreferrer">linkedin.com/in/kedar-pathare-b6a260433<span class="sr-only"> (opens in a new tab)</span></a></div>
+            </li>
+            <li class="contact__row">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <div class="contact__value"><span class="contact__label">GitHub</span><a href="https://github.com/kedardev01" target="_blank" rel="noopener noreferrer">github.com/kedardev01<span class="sr-only"> (opens in a new tab)</span></a></div>
+            </li>
+          </ul>
+          <p class="sr-only" id="copyStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <aside class="contact__panel" aria-labelledby="looking-title">
+          <h3 class="contact__panel-title" id="looking-title">What I’m looking for</h3>
+          <dl class="facts">
+            <div class="facts__row"><dt>Role</dt><dd>.NET / C# internship</dd></div>
+            <div class="facts__row"><dt>Duration</dt><dd>1 to 3 months</dd></div>
+            <div class="facts__row"><dt>Work mode</dt><dd>Remote, or on-site in Mumbai</dd></div>
+          </dl>
+          <a class="btn btn--solid contact__cta" href="mailto:kedarpathare01@gmail.com?subject=Internship%20enquiry%20for%20Kedar&amp;body=Hello%20Kedar%2C%0A%0A">Email me</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>&copy; <span id="currentYear">2026</span> Kedar Ravindra Pathare. Built with plain HTML, CSS and JavaScript.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
