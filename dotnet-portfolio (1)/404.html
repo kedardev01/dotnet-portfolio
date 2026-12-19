@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#512bd4">
+  <title>Page not found | Kedar Pathare</title>
+  <!--
+    This page is fully self-contained (inline CSS, system fonts) so it still looks right
+    when GitHub Pages serves it from a nested address such as /dotnet-portfolio/a/b/c.
+    If you rename the repository, update the two links to "/dotnet-portfolio/" below.
+  -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 1.5rem;
+      background: radial-gradient(50rem 30rem at 85% 0%, rgba(255,255,255,.14), transparent 62%), #512bd4;
+      color: #fff; font: 400 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { width: min(40rem, 100%); min-width: 0; }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -.02em; }
+    p { margin: 0 0 1.5rem; max-width: 32rem; color: rgba(255,255,255,.92); }
+    .console {
+      margin-bottom: 2rem; overflow: hidden; border-radius: 12px;
+      background: #0c0a18; border: 1px solid #2e2a4c; color: #e8e5f6;
+      box-shadow: 0 18px 40px -18px rgba(8,4,40,.55);
+    }
+    .console__bar { height: 2.25rem; background: #181531; border-bottom: 1px solid #2e2a4c; padding: .45rem 0 0 .6rem; }
+    .console__tab { display: inline-block; padding: .3rem 1rem; background: #0c0a18; border-radius: 8px 8px 0 0; font: 400 .8125rem/1.2 Consolas, "Cascadia Mono", ui-monospace, Menlo, monospace; }
+    pre { margin: 0; padding: 1.1rem 1.25rem 1.3rem; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 .875rem/1.65 Consolas, "Cascadia Mono", ui-monospace, Menlo, monospace; }
+    .dim { color: #9792b3; } .cmd { color: #ffe08a; } .err { color: #fbbf24; }
+    .btn {
+      display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem;
+      border-radius: 8px; background: #fff; color: #3b1fa8; font-weight: 650; text-decoration: none;
+    }
+    .btn:hover { filter: brightness(.95); }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="console" role="group" aria-label="Terminal window showing a not-found error">
+      <div class="console__bar"><span class="console__tab">Portfolio</span></div>
+<pre><span class="dim">PS C:\Portfolio&gt;</span> <span class="cmd">dotnet run</span>
+<span class="err">Unhandled exception. System.IO.FileNotFoundException:</span>
+<span class="err">  Could not find the page '<span id="missing-path">this address</span>'.</span></pre>
+    </div>
+    <h1>Page not found</h1>
+    <p>That address doesn’t lead anywhere. The page may have moved, or the link may be mistyped. The portfolio is one click away.</p>
+    <a class="btn" href="/dotnet-portfolio/">Back to the portfolio</a>
+  </main>
+  <script>
+    (function () {
+      var el = document.getElementById("missing-path");
+      if (el && location.pathname) el.textContent = location.pathname;
+    })();
+  </script>
+</body>
+</html>

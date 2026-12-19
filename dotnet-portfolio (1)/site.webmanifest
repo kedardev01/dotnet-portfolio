@@ -1,0 +1,14 @@
+{
+  "name": "Kedar Pathare | C# and .NET Developer",
+  "short_name": "Kedar Pathare",
+  "description": "Portfolio of Kedar Pathare, a third-year B.Sc. IT student who builds with C#, ASP.NET Core and SQL Server.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#512bd4",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
