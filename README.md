@@ -17,6 +17,7 @@ dotnet-portfolio/
 ├── sitemap.xml            Search engine sitemap
 ├── .nojekyll              Tells GitHub Pages to serve the files as they are
 └── assets/
+    ├── Kedar-Pathare-Resume.pdf  Downloadable one-page resume
     ├── css/style.css      Design tokens, layout, light and dark themes
     ├── js/main.js         Theme switch, mobile menu, section highlight, copy email
     ├── fonts/             Archivo and Cascadia Mono (SIL Open Font License)
@@ -25,11 +26,12 @@ dotnet-portfolio/
 
 ## Highlights
 
-- **Code-editor hero.** The introduction is a `KedarProfile.cs` class shown in an editor-style card with C# syntax highlighting, and each project is shown as the console program it is.
+- **Clear introduction.** The hero headline identifies Kedar as an aspiring .NET Developer and includes a visible Download Resume button. The code-editor card shows a simple `KedarProfile.cs` example.
 - **Light and dark themes.** Follows the visitor's system setting, with a switch that remembers their choice.
 - **Accessible.** Passes automated WCAG 2.2 AA checks in both themes. Semantic landmarks, skip link, visible focus, keyboard-friendly menu, 44px touch targets and reduced-motion support.
 - **Fast and private.** Self-hosted fonts, no trackers, no external scripts. The only JavaScript is `main.js` (about 5 KB).
-- **Real console projects.** The programs shown on the site are in the [csharp-projects](https://github.com/kedardev01/csharp-projects) repository.
+- **Real console projects.** The programs shown on the site are in the [csharp-projects](https://github.com/kedardev01/csharp-projects) repository, linked once beneath the project cards.
+- **Downloadable resume.** The one-page PDF is stored at `assets/Kedar-Pathare-Resume.pdf` and linked from the hero.
 - **Share-ready.** Social preview image, canonical address, structured data for search engines, favicon and app icons.
 - **Print-friendly.** Printing or saving as PDF produces a clean, light-coloured page.
 
@@ -59,15 +61,11 @@ If you use a different repository name, search for `dotnet-portfolio` in `index.
 <p class="project__link"><a href="https://github.com/kedardev01/REPO-NAME" target="_blank" rel="noopener noreferrer">View source on GitHub<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
 ```
 
-**Add a résumé.** Put `Kedar-Pathare-Resume.pdf` in an `assets/` subfolder, then add a third button next to "Contact me" in the hero:
-
-```html
-<a class="btn btn--ghost" href="assets/Kedar-Pathare-Resume.pdf" download>Download résumé</a>
-```
+**Update the résumé.** Replace `assets/Kedar-Pathare-Resume.pdf` with the revised PDF, keeping the same file name. The hero's **Download Resume** button already links to that file.
 
 **Change colours.** Every colour is a variable at the top of `assets/css/style.css`. The light theme is in `:root` and the dark theme is in `:root[data-theme="dark"]`. The hero colour is `--field`.
 
-**Update skills.** Edit the `<li class="skill">` rows: each has a name and a one-line description. Copy a row to add a skill, and a whole `<div class="skill-group">` to add a group.
+**Update skills.** Edit the four category groups in the Technical Skills section. Add or remove a `<span class="skill-tag">` inside the category you want to change.
 
 ## Things to check before you publish
 

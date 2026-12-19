@@ -293,6 +293,7 @@ button { font: inherit; color: inherit; }
   font-size: clamp(1.35rem, 2.4vw, 1.75rem);
   font-weight: 600; letter-spacing: -.01em; line-height: 1.2;
 }
+.hero__stack { margin-top: .55rem; color: rgba(255, 255, 255, .88); font-size: 1rem; font-weight: 550; letter-spacing: .02em; }
 .hero__summary {
   margin-top: 1rem; max-width: 33rem;
   color: rgba(255, 255, 255, .92);
@@ -404,10 +405,13 @@ button { font: inherit; color: inherit; }
 .principles dd { color: var(--ink-2); }
 
 /* Skills */
-.skill-group + .skill-group { margin-top: 2.5rem; }
+.skill-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+.skill-group { min-width: 0; padding-top: 1rem; border-top: 1px solid var(--rule-strong); }
 .skill-group__title {
-  margin-bottom: .5rem; font-size: 1.0625rem; font-weight: 650; color: var(--violet);
+  margin-bottom: .75rem; font-size: 1.0625rem; font-weight: 650; color: var(--violet);
 }
+.skill-tags { display: flex; flex-wrap: wrap; gap: .55rem; }
+.skill-tag { display: inline-flex; align-items: center; min-height: 2.2rem; padding: .35rem .75rem; border: 1px solid var(--rule-strong); border-radius: 999px; color: var(--ink); background: var(--bg); font-size: .98rem; font-weight: 550; }
 .skill {
   display: grid; grid-template-columns: 12rem minmax(0, 1fr);
   align-items: baseline; gap: .35rem 1.5rem;
@@ -443,7 +447,9 @@ button { font: inherit; color: inherit; }
   margin-top: clamp(2.25rem, 4vw, 3.5rem); padding-top: 1.5rem;
   border-top: 1px solid var(--rule); color: var(--ink-2); max-width: 44rem;
 }
-.projects__note a, .project__link a {
+.projects__note > p { max-width: 44rem; }
+.projects__note .projects__github-cta { margin-top: 1rem; color: var(--btn-ink); text-decoration: none; }
+.projects__note a:not(.btn), .project__link a {
   display: inline-flex; align-items: center; gap: .3rem;
   color: var(--violet); font-weight: 600; text-underline-offset: .22em;
 }
@@ -552,6 +558,7 @@ button { font: inherit; color: inherit; }
 
 @media (max-width: 44rem) {
   .projects { grid-template-columns: minmax(0, 1fr); }
+  .skill-groups { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .skill { grid-template-columns: minmax(0, 1fr); }
   .principles__row { grid-template-columns: minmax(0, 1fr); }
   .console--hero .console__body, .project .console__body { min-height: 0; }
